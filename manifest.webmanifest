@@ -1,13 +1,15 @@
 
 {
+  "id": "/shagor-pwa/",
   "name": "SHAGOR Online Shop",
   "short_name": "SHAGOR",
-  "description": "SHAGOR Online Shopping Bangladesh",
+  "description": "আপনার পছন্দের পণ্য, আপনার হাতের নাগালে",
+  "lang": "bn-BD",
   "start_url": "/shagor-pwa/",
   "scope": "/shagor-pwa/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
+  "background_color": "#f8f5ff",
   "theme_color": "#6b32cd",
   "icons": [
     {
@@ -20,7 +22,7 @@
       "src": "/shagor-pwa/assets/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
