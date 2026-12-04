@@ -13,13 +13,13 @@
   "theme_color": "#6b32cd",
   "icons": [
     {
-      "src": "/shagor-pwa/assets/icon-192.png",
+      "src": "/shagor-pwa/icon-192.png"
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/shagor-pwa/assets/icon-512.png",
+      "src": "/shagor-pwa/icon-512.png"
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
