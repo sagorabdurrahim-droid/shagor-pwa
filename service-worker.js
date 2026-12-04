@@ -1,4 +1,4 @@
-
+const CACHE_NAME = "shagor-pwa-v4";
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
