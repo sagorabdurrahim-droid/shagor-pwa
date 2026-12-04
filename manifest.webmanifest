@@ -25,3 +25,27 @@
     }
   ]
 }
+
+{
+  "name": "SHAGOR Online Shop",
+  "short_name": "SHAGOR",
+  "start_url": "/shagor-pwa/",
+  "scope": "/shagor-pwa/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6b32cd",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
