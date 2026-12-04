@@ -11,6 +11,7 @@
   "orientation": "portrait",
   "background_color": "#f8f5ff",
   "theme_color": "#6b32cd",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "/shagor-pwa/icon-192.png",
